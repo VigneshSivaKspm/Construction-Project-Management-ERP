@@ -1,0 +1,20 @@
+export const BRANDING = {
+  productName: 'LEO Construction Project Management ERP',
+  shortName: 'LEO Construction ERP',
+  shortMark: 'LEO',
+  companyName: 'Legendary One',
+  companyWebsite: 'https://www.legendaryone.in/',
+  companyTagline: 'Where Innovation Meets Excellence',
+  productTagline: 'Plan Better. Build Smarter. Deliver Excellence.',
+  logoUrl: '/images/legendary-one-logo.png',
+  externalLogoUrl: 'https://www.legendaryone.in/logo.png',
+  poweredBy: 'Powered by Legendary One',
+  developerCreditPrefix: 'Crafted By ',
+  developerCreditLink: 'Legendary One',
+  gradient:
+    'linear-gradient(90deg, #0066E6 0%, #22C8F4 28%, #65D6B1 55%, #91D66A 78%, #C9EE48 100%)',
+  dbName: 'leo-construction-erp',
+  currency: 'INR',
+  currencySymbol: '₹',
+  financialYearLabel: 'FY 2026-27',
+} as const
